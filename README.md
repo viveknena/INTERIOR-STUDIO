@@ -23,4 +23,5 @@ A premium interior design cost estimation tool with a WoodMart-inspired aestheti
 
 ## Admin Credentials
 - **Username**: `admin`
-- **Password**: `123`
+- **Password**: `password123`
+
