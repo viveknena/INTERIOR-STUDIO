@@ -21,7 +21,6 @@ A premium interior design cost estimation tool with a WoodMart-inspired aestheti
 3. If not, import `db_setup.sql` via phpMyAdmin.
 4. Open `http://localhost/interior-design-estimator` in your browser.
 
-## Admin Credentials
-- **Username**: `admin`
-- **Password**: `password123`
+
+
 
